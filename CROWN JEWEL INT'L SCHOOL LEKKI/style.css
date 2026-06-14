@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/*top-section*/
+#top{
+    display: flex;
+     justify-content: center;
+     align-items: center;
+     background-color: #6f921e;
+}
+.logo{
+     height: 100%;
+     width: 40vh;
+}
+/*navigation-section*/
+#nav-section {
+    background-color: white;
+    color: black;
+    padding: 1rem;
+}
+
+.nav-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-box li {
+    list-style: none;
+    margin-right: 1rem;
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.nav-box a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-box li:hover {
+    transform:scale(1.1);
+}
+.nav-box li:active {
+    transform: scale(0.9);
+}
+
+.contactBtn {
+    background-color: rgb(190, 246, 7);
+    color: black;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease;
+}
+
+.contactBtn:hover {
+    background-color: #fff;
+}
+.contactBtn:active {
+    background-color: #f48610;
+}
+
+/*school-section*/
+.school-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    padding: 2rem;
+}
+
+.school-img{
+    width: 70px;
+    height: 100%;
+}
+
+.box1{
+    width: 350px;
+    height: 100%;
+    background-color: #6f921e;
+    color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+.readBtn{
+    background-color: rgb(190, 246, 7);
+    color: black;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease;
+}
+.readBtn:active{
+    background-color: #f48610;
+}
+/*about-section*/
+#about li{
+    margin: 0.5rem 0;
+}
+
+
+/*contact-section*/
+.contactBox{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 5rem;
+}
+
+.box2 img{
+    width: 50px;
+    height: 100%;
+}
+.box2 span{
+    gap:5rem;
+}
+.box2 a{
+    text-decoration: none;
+}
+
+footer{
+    background-color: rgb(240, 133, 20);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    font-weight: 300;
+}
